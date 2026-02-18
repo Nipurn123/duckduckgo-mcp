@@ -1,0 +1,56 @@
+{
+  "name": "duckduckgo-mcp",
+  "version": "1.0.0",
+  "description": "Free unlimited web search MCP server using DuckDuckGo. No API keys required. Search, crawl, and research with AI-powered ranking.",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "duckduckgo-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "start": "node build/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "duckduckgo",
+    "search",
+    "web-search",
+    "web-crawler",
+    "model-context-protocol",
+    "claude",
+    "ai",
+    "llm",
+    "free-search",
+    "no-api-key"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opencode-ai/duckduckgo-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/opencode-ai/duckduckgo-mcp/issues"
+  },
+  "homepage": "https://github.com/opencode-ai/duckduckgo-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ]
+}
